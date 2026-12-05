@@ -3,18 +3,19 @@ import path from 'node:path';
 
 import babelParser from '@babel/eslint-parser';
 import ember from 'eslint-plugin-ember/recommended';
-import n from 'eslint-plugin-n';
+import { defineConfig } from 'eslint/config';
 import globals from 'globals';
-import ts from 'typescript-eslint';
 
+import packEmberTypescript from '../packs/ember-typescript.js';
+import packEmber from '../packs/ember.js';
+import packNodeModule from '../packs/node-module.js';
+import packNodeScript from '../packs/node-script.js';
+import packTypescriptTyped from '../packs/typescript-typed.js';
+import packTypescript from '../packs/typescript.js';
 import * as parserOptions from '../parser-options.js';
 import { hasDep, hasTypeModule, hasTypescript } from '../utils.js';
 import base from './base.js';
 import emberTemplates from './rules/ember-templates.js';
-import emberTypescript from './rules/ember-typescript.js';
-import emberRules from './rules/ember.js';
-import typescriptTyped from './rules/typescript-typed.js';
-import typescript from './rules/typescript.js';
 
 /**
  * @param {string} root the directory of the ESLint config file. can be import.meta.dirname
@@ -47,7 +48,7 @@ export default function config(root) {
         };
   }
 
-  return ts.config(
+  return defineConfig(
     [
       ...base(root),
       /**
@@ -63,7 +64,7 @@ export default function config(root) {
             ...globals.browser
           }
         },
-        extends: [ember.configs.base, ember.configs.gjs, emberRules]
+        extends: [packEmber]
       },
       hasTS
         ? {
@@ -74,14 +75,7 @@ export default function config(root) {
               parser: ember.parser,
               parserOptions: esm.ts
             },
-            extends: [
-              ...typescript,
-              ...typescriptTyped,
-              ember.configs.base,
-              ember.configs.gts,
-              emberRules,
-              emberTypescript
-            ]
+            extends: [packTypescript, packTypescriptTyped, packEmber, packEmberTypescript]
           }
         : undefined,
       /**
@@ -113,7 +107,7 @@ export default function config(root) {
             ? ['config/**/*.js', 'tests/dummy/config/**/*.js', '*.cjs']
             : ['config/**/*.js', 'tests/dummy/config/**/*.js', '*.js'])
         ],
-        extends: [n.configs['flat/recommended-script']]
+        extends: [packNodeScript]
       },
       /**
        * ESM node files
@@ -122,7 +116,7 @@ export default function config(root) {
       {
         name: 'gossi/ember/node/esm',
         files: ['**/*.mjs', ...(isTypeModule ? ['*.js'] : [])],
-        extends: [n.configs['flat/recommended-module']],
+        extends: [packNodeModule],
         languageOptions: {
           parserOptions: esm.js
         }

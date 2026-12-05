@@ -11,7 +11,8 @@
     "./base": "./src/configs/base.js",
     "./ember": "./src/configs/ember.js",
     "./json": "./src/configs/json.js",
-    "./node": "./src/configs/node.js"
+    "./node": "./src/configs/node.js",
+    "./oxlint-migration": "./src/oxlint-migration.js"
   },
   "scripts": {
     "fmt": "oxfmt --check .",
@@ -44,7 +45,6 @@
     "@gossi/config-oxlint": "workspace:*",
     "eslint": "catalog:lint",
     "eslint-plugin-ember": "catalog:lint",
-    "eslint-plugin-qunit": "catalog:lint",
     "oxfmt": "catalog:lint",
     "oxlint": "catalog:lint",
     "prettier": "catalog:lint",

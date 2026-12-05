@@ -115,6 +115,54 @@ import json from '@gossi/config-eslint/json';
 export default json();
 ```
 
+## Oxlint migration
+
+oxlint does not parse `.gjs`/`.gts` yet, and skips them by extension (oxfmt likewise).
+That allows a hybrid split: oxlint and oxfmt cover the codebase, ESLint runs only over
+the template-tag files, and formats them too. See
+[`testing/ember-app`](../../testing/ember-app) for a working setup, alongside its
+classic sibling [`testing/ember-app-eslint`](../../testing/ember-app-eslint).
+
+`@gossi/config-eslint/oxlint-migration` is the ESLint-side half: a `globalIgnores`
+config for the extensions oxlint/oxfmt own plus the usual build directories. You then
+place a facade in a block per template-tag extension. The block's `files` restricts
+everything the facade extends (ESLint ANDs the patterns), so the facade's js/ts parts
+resolve to nothing and only the `.gjs`/`.gts` behavior stays effective:
+
+```js
+import ember from '@gossi/config-eslint/ember';
+import oxlintMigration from '@gossi/config-eslint/oxlint-migration';
+import { defineConfig } from 'eslint/config';
+
+export default defineConfig([
+  ...oxlintMigration,
+  { name: 'app/gjs', files: ['**/*.gjs'], extends: [ember(import.meta.dirname)] },
+  { name: 'app/gts', files: ['**/*.gts'], extends: [ember(import.meta.dirname)] }
+]);
+```
+
+```json
+{
+  "scripts": {
+    "fmt": "oxfmt --check .",
+    "fmt:fix": "oxfmt .",
+    "lint:js": "oxlint . && eslint .",
+    "lint:js:fix": "oxlint . --fix && eslint . --fix"
+  }
+}
+```
+
+Coverage gaps of this split: eslint-plugin-ember rules on plain `.js`/`.ts` files,
+eslint-plugin-qunit on non template-tag tests and eslint-plugin-n on node files have no
+oxlint counterpart, those files keep their non-Ember oxlint ruleset and lose the rest.
+The rules that only make sense inside `<template>` still run, since they live in
+`.gjs`/`.gts` files. When oxlint parses the extensions natively, the blocks and the
+migration import are all you delete.
+
+Internals: the facades compose private rule packs from `src/packs/`. They are not a
+public API; scoped extension of the facades covers the composition needs they were
+built for.
+
 ## Debugging
 
 To see what the resolved config looks like for a file
