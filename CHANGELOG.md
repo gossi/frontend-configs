@@ -1,5 +1,21 @@
 # Changelog
 
+## Release (2026-12-05)
+
+* @gossi/config-eslint 1.5.0 (minor)
+* @gossi/config-oxlint 0.1.0 (minor)
+
+#### :rocket: Enhancement
+* `@gossi/config-eslint`, `@gossi/config-oxlint`
+  * [#1759](https://github.com/gossi/frontend-configs/pull/1759) eslint -> oxc migration ([@gossi](https://github.com/gossi))
+
+#### :bug: Bug Fix
+* `@gossi/config-eslint`
+  * [#1737](https://github.com/gossi/frontend-configs/pull/1737) Fix detection-based rules ([@gossi](https://github.com/gossi))
+
+#### Committers: 1
+- Thomas Gossmann ([@gossi](https://github.com/gossi))
+
 ## Release (2026-10-25)
 
 * @gossi/config-eslint 1.4.0 (minor)
