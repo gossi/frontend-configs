@@ -598,8 +598,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/targets
       '@types/node':
-        specifier: ~26.6.6
-        version: 26.6.6
+        specifier: ~26.6.11
+        version: 26.6.11
       eslint:
         specifier: catalog:lint
         version: 10.5.0(jiti@2.6.1)(supports-color@10.2.2)
@@ -623,7 +623,7 @@ importers:
         version: 6.0.3
       vitest:
         specifier: catalog:test
-        version: 5.0.0(@types/node@26.6.6)(jsdom@25.0.1(supports-color@10.2.2))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 5.0.0(@types/node@26.6.11)(jsdom@25.0.1(supports-color@10.2.2))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
 
   testing/ember-addon:
     dependencies:
@@ -666,7 +666,7 @@ importers:
         version: 1.21.4(@babel/core@7.29.7(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)
       '@embroider/vite':
         specifier: catalog:ember
-        version: 1.8.0(@babel/core@7.29.7(supports-color@10.2.2))(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 1.8.0(@babel/core@7.29.7(supports-color@10.2.2))(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
       '@glimmer/component':
         specifier: catalog:ember
         version: 2.0.0(supports-color@10.2.2)
@@ -711,7 +711,7 @@ importers:
         version: 7.4.1(@glimmer/component@2.0.0(supports-color@10.2.2))(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
-        version: 0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
       eslint:
         specifier: catalog:lint
         version: 10.5.0(jiti@2.6.1)(supports-color@10.2.2)
@@ -750,7 +750,7 @@ importers:
         version: 6.0.3
       vite:
         specifier: catalog:build
-        version: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
+        version: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
 
   testing/ember-app:
     devDependencies:
@@ -774,7 +774,7 @@ importers:
         version: 2.0.0
       '@ember/optional-features':
         specifier: catalog:ember
-        version: 3.0.0(@types/node@26.6.6)(supports-color@10.2.2)
+        version: 3.0.0(@types/node@26.6.11)(supports-color@10.2.2)
       '@ember/string':
         specifier: catalog:ember
         version: 4.0.1
@@ -795,7 +795,7 @@ importers:
         version: 3.0.6(@babel/core@7.29.7(supports-color@10.2.2))(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)
       '@embroider/vite':
         specifier: catalog:ember
-        version: 1.8.0(@babel/core@7.29.7(supports-color@10.2.2))(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 1.8.0(@babel/core@7.29.7(supports-color@10.2.2))(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
       '@eslint/js':
         specifier: catalog:lint
         version: 10.0.1(eslint@10.5.0(jiti@2.6.1)(supports-color@10.2.2))
@@ -852,7 +852,7 @@ importers:
         version: 7.4.1(@glimmer/component@2.0.0(supports-color@10.2.2))(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
-        version: 0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
       ember-welcome-page:
         specifier: ^8.0.6
         version: 8.0.6(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
@@ -900,7 +900,7 @@ importers:
         version: 8.57.1(eslint@10.5.0(jiti@2.6.1)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       vite:
         specifier: catalog:build
-        version: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
+        version: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
 
 packages:
 
@@ -3649,8 +3649,8 @@ packages:
   '@types/minimatch@5.1.2':
     resolution: {integrity: sha512-K0VQKziLUWkVKiRVrx4a40iPaxTUefQmjtkQofBkYRcoaaL/8rhwDWww9qWbrgicNOgnpIsMxyNIUM4+n6dUIA==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@types/qunit@2.19.13':
     resolution: {integrity: sha512-N4xp3v4s7f0jb2Oij6+6xw5QhH7/IgHCoGIFLCWtbEWoPkGYp8Te4mIwIP21qaurr6ed5JiPMiy2/ZoiGPkLIw==}
@@ -9652,10 +9652,10 @@ snapshots:
 
   '@ember/library-tsconfig@3.0.0': {}
 
-  '@ember/optional-features@3.0.0(@types/node@26.6.6)(supports-color@10.2.2)':
+  '@ember/optional-features@3.0.0(@types/node@26.6.11)(supports-color@10.2.2)':
     dependencies:
       ember-cli-version-checker: 5.1.2(supports-color@10.2.2)
-      inquirer: 13.4.3(@types/node@26.6.6)
+      inquirer: 13.4.3(@types/node@26.6.11)
       silent-error: 1.1.1(supports-color@10.2.2)
       tinyglobby: 0.2.17
     transitivePeerDependencies:
@@ -9802,7 +9802,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.0(@babel/core@7.29.7(supports-color@10.2.2))(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))':
+  '@embroider/vite@1.8.0(@babel/core@7.29.7(supports-color@10.2.2))(@embroider/core@4.6.10(@glint/template@1.11.1)(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))':
     dependencies:
       '@embroider/core': 4.6.10(@glint/template@1.11.1)(supports-color@10.2.2)
       '@embroider/macros': 1.21.4(@babel/core@7.29.7(supports-color@10.2.2))(@glint/template@1.11.1)(supports-color@10.2.2)
@@ -9818,7 +9818,7 @@ snapshots:
       jsdom: 25.0.1(supports-color@10.2.2)
       send: 1.2.1(supports-color@10.2.2)
       terser: 5.51.2
-      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
+      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
     optionalDependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
     transitivePeerDependencies:
@@ -10056,122 +10056,122 @@ snapshots:
 
   '@inquirer/ansi@2.0.5': {}
 
-  '@inquirer/checkbox@5.1.5(@types/node@26.6.6)':
+  '@inquirer/checkbox@5.1.5(@types/node@26.6.11)':
     dependencies:
       '@inquirer/ansi': 2.0.5
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
       '@inquirer/figures': 2.0.5
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/confirm@6.0.13(@types/node@26.6.6)':
+  '@inquirer/confirm@6.0.13(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/core@11.1.10(@types/node@26.6.6)':
+  '@inquirer/core@11.1.10(@types/node@26.6.11)':
     dependencies:
       '@inquirer/ansi': 2.0.5
       '@inquirer/figures': 2.0.5
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
       cli-width: 4.1.0
       fast-wrap-ansi: 0.2.0
       mute-stream: 3.0.0
       signal-exit: 4.1.0
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/editor@5.1.2(@types/node@26.6.6)':
+  '@inquirer/editor@5.1.2(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/external-editor': 3.0.0(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/external-editor': 3.0.0(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/expand@5.0.14(@types/node@26.6.6)':
+  '@inquirer/expand@5.0.14(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/external-editor@3.0.0(@types/node@26.6.6)':
+  '@inquirer/external-editor@3.0.0(@types/node@26.6.11)':
     dependencies:
       chardet: 2.1.1
       iconv-lite: 0.7.2
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   '@inquirer/figures@2.0.5': {}
 
-  '@inquirer/input@5.0.13(@types/node@26.6.6)':
+  '@inquirer/input@5.0.13(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/number@4.0.13(@types/node@26.6.6)':
+  '@inquirer/number@4.0.13(@types/node@26.6.11)':
     dependencies:
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/password@5.0.13(@types/node@26.6.6)':
-    dependencies:
-      '@inquirer/ansi': 2.0.5
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
-    optionalDependencies:
-      '@types/node': 26.6.6
-
-  '@inquirer/prompts@8.4.3(@types/node@26.6.6)':
-    dependencies:
-      '@inquirer/checkbox': 5.1.5(@types/node@26.6.6)
-      '@inquirer/confirm': 6.0.13(@types/node@26.6.6)
-      '@inquirer/editor': 5.1.2(@types/node@26.6.6)
-      '@inquirer/expand': 5.0.14(@types/node@26.6.6)
-      '@inquirer/input': 5.0.13(@types/node@26.6.6)
-      '@inquirer/number': 4.0.13(@types/node@26.6.6)
-      '@inquirer/password': 5.0.13(@types/node@26.6.6)
-      '@inquirer/rawlist': 5.2.9(@types/node@26.6.6)
-      '@inquirer/search': 4.1.9(@types/node@26.6.6)
-      '@inquirer/select': 5.1.5(@types/node@26.6.6)
-    optionalDependencies:
-      '@types/node': 26.6.6
-
-  '@inquirer/rawlist@5.2.9(@types/node@26.6.6)':
-    dependencies:
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
-    optionalDependencies:
-      '@types/node': 26.6.6
-
-  '@inquirer/search@4.1.9(@types/node@26.6.6)':
-    dependencies:
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/figures': 2.0.5
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
-    optionalDependencies:
-      '@types/node': 26.6.6
-
-  '@inquirer/select@5.1.5(@types/node@26.6.6)':
+  '@inquirer/password@5.0.13(@types/node@26.6.11)':
     dependencies:
       '@inquirer/ansi': 2.0.5
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/figures': 2.0.5
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
-  '@inquirer/type@4.0.5(@types/node@26.6.6)':
+  '@inquirer/prompts@8.4.3(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/checkbox': 5.1.5(@types/node@26.6.11)
+      '@inquirer/confirm': 6.0.13(@types/node@26.6.11)
+      '@inquirer/editor': 5.1.2(@types/node@26.6.11)
+      '@inquirer/expand': 5.0.14(@types/node@26.6.11)
+      '@inquirer/input': 5.0.13(@types/node@26.6.11)
+      '@inquirer/number': 4.0.13(@types/node@26.6.11)
+      '@inquirer/password': 5.0.13(@types/node@26.6.11)
+      '@inquirer/rawlist': 5.2.9(@types/node@26.6.11)
+      '@inquirer/search': 4.1.9(@types/node@26.6.11)
+      '@inquirer/select': 5.1.5(@types/node@26.6.11)
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
+
+  '@inquirer/rawlist@5.2.9(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
+    optionalDependencies:
+      '@types/node': 26.6.11
+
+  '@inquirer/search@4.1.9(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/figures': 2.0.5
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
+    optionalDependencies:
+      '@types/node': 26.6.11
+
+  '@inquirer/select@5.1.5(@types/node@26.6.11)':
+    dependencies:
+      '@inquirer/ansi': 2.0.5
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/figures': 2.0.5
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
+    optionalDependencies:
+      '@types/node': 26.6.11
+
+  '@inquirer/type@4.0.5(@types/node@26.6.11)':
+    optionalDependencies:
+      '@types/node': 26.6.11
 
   '@isaacs/cliui@8.0.2':
     dependencies:
@@ -10980,11 +10980,11 @@ snapshots:
 
   '@socket.io/component-emitter@3.1.2': {}
 
-  '@storybook/builder-vite@10.6.2(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))':
+  '@storybook/builder-vite@10.6.2(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))':
     dependencies:
       storybook: 10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       ts-dedent: 2.3.0
-      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
+      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
 
   '@storybook/global@5.0.0': {}
 
@@ -11072,7 +11072,7 @@ snapshots:
 
   '@types/cors@2.8.18':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   '@types/deep-eql@4.0.2': {}
 
@@ -11087,12 +11087,12 @@ snapshots:
 
   '@types/fs-extra@5.1.0':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   '@types/glob@8.1.0':
     dependencies:
       '@types/minimatch': 5.1.2
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   '@types/hast@3.0.5':
     dependencies:
@@ -11104,7 +11104,7 @@ snapshots:
 
   '@types/minimatch@5.1.2': {}
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -11113,7 +11113,7 @@ snapshots:
   '@types/rimraf@2.0.5':
     dependencies:
       '@types/glob': 8.1.0
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   '@types/rsvp@4.0.9': {}
 
@@ -11286,14 +11286,14 @@ snapshots:
       chai: 5.2.0
       tinyrainbow: 2.0.0
 
-  '@vitest/mocker@5.0.0(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))':
+  '@vitest/mocker@5.0.0(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.0
       estree-walker: 3.0.3
       magic-string: 1.2.3
     optionalDependencies:
-      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
+      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
 
   '@vitest/pretty-format@3.2.4':
     dependencies:
@@ -12626,9 +12626,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-storybook@0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)):
+  ember-storybook@0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(supports-color@10.2.2)(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)):
     dependencies:
-      '@storybook/builder-vite': 10.6.2(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
+      '@storybook/builder-vite': 10.6.2(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
       '@storybook/global': 5.0.0
       content-tag: 4.2.0
       ember-modifier: 4.3.0(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
@@ -12638,7 +12638,7 @@ snapshots:
       ts-dedent: 2.3.0
       typedoc: 0.28.20(typescript@6.0.3)
       typedoc-plugin-ember: 0.0.3(typedoc@0.28.20(typescript@6.0.3))(typescript@6.0.3)
-      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
+      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@babel/core'
       - supports-color
@@ -12688,7 +12688,7 @@ snapshots:
   engine.io@6.6.4(supports-color@10.2.2):
     dependencies:
       '@types/cors': 2.8.18
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       accepts: 1.3.8
       base64id: 2.0.0
       cookie: 0.7.2
@@ -13730,17 +13730,17 @@ snapshots:
 
   ini@7.0.0: {}
 
-  inquirer@13.4.3(@types/node@26.6.6):
+  inquirer@13.4.3(@types/node@26.6.11):
     dependencies:
       '@inquirer/ansi': 2.0.5
-      '@inquirer/core': 11.1.10(@types/node@26.6.6)
-      '@inquirer/prompts': 8.4.3(@types/node@26.6.6)
-      '@inquirer/type': 4.0.5(@types/node@26.6.6)
+      '@inquirer/core': 11.1.10(@types/node@26.6.11)
+      '@inquirer/prompts': 8.4.3(@types/node@26.6.11)
+      '@inquirer/type': 4.0.5(@types/node@26.6.11)
       mute-stream: 3.0.0
       run-async: 4.0.6
       rxjs: 7.8.2
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   internal-slot@1.1.0:
     dependencies:
@@ -16326,7 +16326,7 @@ snapshots:
 
   verkit@0.4.0: {}
 
-  vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0):
+  vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0):
     dependencies:
       '@oxc-project/runtime': 0.115.0
       lightningcss: 1.32.0
@@ -16335,7 +16335,7 @@ snapshots:
       rolldown: 1.0.0-rc.9(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       esbuild: 0.27.1
       fsevents: 2.3.3
       jiti: 2.6.1
@@ -16345,10 +16345,10 @@ snapshots:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  vitest@5.0.0(@types/node@26.6.6)(jsdom@25.0.1(supports-color@10.2.2))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)):
+  vitest@5.0.0(@types/node@26.6.11)(jsdom@25.0.1(supports-color@10.2.2))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)):
     dependencies:
       '@types/chai': 5.2.2
-      '@vitest/mocker': 5.0.0(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
+      '@vitest/mocker': 5.0.0(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
       chai: 6.2.2
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -16359,10 +16359,10 @@ snapshots:
       tinybench: 6.1.4
       tinyexec: 1.3.0
       tinyglobby: 0.2.17
-      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.6)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
+      vite: 8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       jsdom: 25.0.1(supports-color@10.2.2)
     transitivePeerDependencies:
       - msw
