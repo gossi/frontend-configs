@@ -1,11 +1,12 @@
-import n from 'eslint-plugin-n';
-import ts from 'typescript-eslint';
+import { defineConfig } from 'eslint/config';
 
+import packNodeModule from '../packs/node-module.js';
+import packNodeScript from '../packs/node-script.js';
+import packTypescriptTyped from '../packs/typescript-typed.js';
+import packTypescript from '../packs/typescript.js';
 import * as parserOptions from '../parser-options.js';
 import { hasTypeModule, hasTypescript } from '../utils.js';
 import base from './base.js';
-import typescriptTyped from './rules/typescript-typed.js';
-import typescript from './rules/typescript.js';
 
 /**
  * @param {string} root the directory of the ESLint config file. can be import.meta.dirname
@@ -15,7 +16,7 @@ export default function config(root) {
   let esm = parserOptions.esm(root);
   let isTypeModule = hasTypeModule(root);
 
-  return ts.config(
+  return defineConfig(
     [
       ...base(root),
       /**
@@ -24,7 +25,7 @@ export default function config(root) {
       {
         name: 'gossi/node/esm',
         files: ['**/*.mjs', ...(isTypeModule ? ['**/*.js'] : [])],
-        extends: [n.configs['flat/recommended-module']],
+        extends: [packNodeModule],
         languageOptions: {
           parserOptions: esm.js
         }
@@ -36,7 +37,7 @@ export default function config(root) {
       {
         name: 'gossi/node/cjs',
         files: ['**/*.cjs', ...(isTypeModule ? [] : ['**/*.js'])],
-        extends: [n.configs['flat/recommended-script']]
+        extends: [packNodeScript]
       },
 
       /**
@@ -49,7 +50,7 @@ export default function config(root) {
             languageOptions: {
               parserOptions: esm.ts
             },
-            extends: [...typescript, ...typescriptTyped]
+            extends: [packTypescript, packTypescriptTyped]
           }
         : undefined
 

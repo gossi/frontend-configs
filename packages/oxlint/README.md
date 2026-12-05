@@ -10,7 +10,17 @@ pnpm add -D @gossi/config-oxlint oxlint
 
 ## Usage
 
-Create an `oxlint.config.ts` (auto-discovered) or any `.js` config passed via `--config`:
+Create an `oxlint.config.ts` (auto-discovered) or any `.js` config passed via
+`--config`:
+
+```js
+// oxlint.config.ts
+import base from '@gossi/config-oxlint/base';
+
+export default base(import.meta.dirname);
+```
+
+or more verbose for overrides:
 
 ```js
 // oxlint.config.ts
@@ -25,6 +35,15 @@ export default defineConfig({
 ```
 
 For Node.js projects (the port of `@gossi/config-eslint/node`):
+
+```js
+// oxlint.config.ts
+import node from '@gossi/config-oxlint/node';
+
+export default node(import.meta.dirname);
+```
+
+or a bit more verbose for overriding rules:
 
 ```js
 // oxlint.config.ts
@@ -83,9 +102,11 @@ locate the executable — install `oxlint-tsgolint` per project that lints TypeS
 > ```
 
 > [!NOTE]
-> Spread the config instead of using `extends`. Oxlint's `extends` merges `rules`,
-> `plugins`, `options` and `overrides` from imported config objects, but **not** `env` and
-> `ignorePatterns`.
+> Spread the config instead of using `extends` only when you also need `env` or
+> `ignorePatterns` from the imported config. Oxlint's `extends` merges `rules`, `plugins`
+> (union), `categories`, `options` and `overrides` (file scoping preserved) from imported
+> config objects, but **not** `env` and `ignorePatterns` (verified on oxlint 1.89 and
+> 1.92). Keep `ignorePatterns` in your root config.
 
 > [!NOTE]
 > Type-aware linting requires the `oxlint-tsgolint` package to be installed in the
@@ -99,8 +120,10 @@ locate the executable — install `oxlint-tsgolint` per project that lints TypeS
 ## Known gaps (no oxlint equivalent, rules dropped)
 
 - **Ember**: `configs/ember.js`, `eslint-plugin-ember`, template rules and `eslint-plugin-qunit`
-  are intentionally not ported (oxlint does not understand `gjs`/`gts`). Ember projects keep
-  using `@gossi/config-eslint`.
+  are intentionally not ported (oxlint does not understand `gjs`/`gts` and skips both
+  extensions silently). A hybrid setup runs ESLint over exactly those files by placing
+  `@gossi/config-eslint/ember` in `files: ['**/*.gjs', '**/*.gts']` blocks, see
+  [`testing/ember-app`](../../testing/ember-app).
 - **`json` config**: `eslint-plugin-json` has no oxlint counterpart. JSON syntax validation
   and formatting are covered by oxfmt (which formats `json`/`jsonc`/`json5`).
 - `no-invalid-this`, `padding-line-between-statements`, `lines-between-class-members` and

@@ -1,13 +1,8 @@
 {
   "extends": "@ember/app-tsconfig",
-  "include": [
-    "src", "tests", "types"
-  ],
+  "include": ["src", "tests", "types"],
   "glint": {
-    "environment": [
-      "ember-loose",
-      "ember-template-imports"
-    ]
+    "environment": ["ember-loose", "ember-template-imports"]
   },
   "compilerOptions": {
     "allowJs": true,
@@ -15,17 +10,9 @@
       // "ember-app-vite/tests/*": [
       //   "./tests/*"
       // ],
-      "#/*": [
-        "./src/*"
-      ],
-      "*": [
-        "./types/*"
-      ]
+      "#/*": ["./src/*"],
+      "*": ["./types/*"]
     },
-    "types": [
-      "ember-source/types",
-      "@embroider/core/virtual",
-      "vite/client"
-    ]
-  },
+    "types": ["ember-source/types", "@embroider/core/virtual", "vite/client"]
+  }
 }

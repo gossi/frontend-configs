@@ -9,7 +9,6 @@ const appName = `ember-app-vite`;
 function formatAsResolverEntries(imports: ReturnType<ImportGlobFunction>) {
   return Object.fromEntries(
     Object.entries(imports).map(([k, v]) => [
-      // eslint-disable-next-line unicorn/no-unsafe-string-replacement
       k.replace(/\.g?(j|t)s$/, '').replace(/^\.\//, `${appName}/`),
       v
     ])
