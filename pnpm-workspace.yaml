@@ -146,7 +146,7 @@ catalogs:
     "@embroider/addon-shim": ^1.10.3
     "@embroider/core": ^4.6.10
     "@embroider/macros": ^1.21.4
-    "@embroider/router": ^3.0.6
+    "@embroider/router": ^4.0.0
     "@embroider/vite": ^1.8.0
     "@glimmer/tracking": 1.1.2
     "@glimmer/validator": 0.95.0
