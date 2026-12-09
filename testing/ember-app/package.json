@@ -74,7 +74,7 @@
     "globals": "catalog:lib",
     "oxfmt": "catalog:lint",
     "oxlint": "catalog:lint",
-    "oxlint-tsgolint": "7.0.2007",
+    "oxlint-tsgolint": "7.0.2009",
     "prettier": "catalog:lint",
     "qunit": "catalog:test",
     "qunit-dom": "catalog:test",
