@@ -242,8 +242,8 @@ catalogs:
       specifier: ^4.1.0
       version: 4.1.0
     '@embroider/addon-dev':
-      specifier: 8.5.3
-      version: 8.5.3
+      specifier: 8.6.0
+      version: 8.6.0
     '@embroider/addon-shim':
       specifier: ^1.10.3
       version: 1.11.0
@@ -281,8 +281,8 @@ catalogs:
       specifier: 13.2.0
       version: 13.2.0
     ember-source:
-      specifier: 7.4.1
-      version: 7.4.1
+      specifier: 7.4.2
+      version: 7.4.2
     ember-template-lint:
       specifier: ^7.9.3
       version: 7.9.3
@@ -657,7 +657,7 @@ importers:
         version: 5.8.1(@babel/core@7.29.7(supports-color@10.2.2))(@glint/template@1.11.2)(supports-color@10.2.2)
       '@embroider/addon-dev':
         specifier: catalog:ember
-        version: 8.5.3(@glint/template@1.11.2)(rollup@4.69.0)(supports-color@10.2.2)
+        version: 8.6.0(@glint/template@1.11.2)(rollup@4.69.0)(supports-color@10.2.2)
       '@embroider/core':
         specifier: catalog:ember
         version: 4.6.10(@glint/template@1.11.2)(supports-color@10.2.2)
@@ -672,7 +672,7 @@ importers:
         version: 2.0.0
       '@glint/ember-tsc':
         specifier: catalog:ember
-        version: 1.14.5(ember-source@7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: catalog:ember
         version: 1.11.2
@@ -708,7 +708,7 @@ importers:
         version: 13.2.0
       ember-source:
         specifier: catalog:ember
-        version: 7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2)
+        version: 7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
         version: 0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
@@ -801,7 +801,7 @@ importers:
         version: 2.0.0
       '@glint/ember-tsc':
         specifier: catalog:ember
-        version: 1.14.5(ember-source@7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: catalog:ember
         version: 1.11.2
@@ -852,7 +852,7 @@ importers:
         version: 13.2.0
       ember-source:
         specifier: catalog:ember
-        version: 7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2)
+        version: 7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
         version: 0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
@@ -966,7 +966,7 @@ importers:
         version: 2.0.0
       '@glint/ember-tsc':
         specifier: catalog:ember
-        version: 1.14.5(ember-source@7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: catalog:ember
         version: 1.11.2
@@ -1011,7 +1011,7 @@ importers:
         version: 13.2.0
       ember-source:
         specifier: catalog:ember
-        version: 7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2)
+        version: 7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
         version: 0.5.0(@babel/core@7.29.7(supports-color@10.2.2))(storybook@10.1.10(@testing-library/dom@10.4.0)(prettier@3.9.4)(react-dom@19.2.0(react@19.2.0))(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.11)(esbuild@0.27.1)(jiti@2.6.1)(terser@5.51.2)(yaml@2.9.0))
@@ -2017,9 +2017,9 @@ packages:
   '@ember/test-waiters@4.1.0':
     resolution: {integrity: sha512-qRFA0OumYv7/C3hmx4ETC2dlPzyD549D+naPhcrnV2xCnc3AZlKouWyoFnNF+Cje918kRp9aEefVgV3vmGL5Bg==}
 
-  '@embroider/addon-dev@8.5.3':
-    resolution: {integrity: sha512-bO+urR7P7fKvAaStNCj7HXJHyHSx55ISWm+8zofbvDumD2dppah256dYCo3NIugW1Bqh+hXu2Iv+e8Yp7TJOQg==}
-    engines: {node: 12.* || 14.* || >= 16}
+  '@embroider/addon-dev@8.6.0':
+    resolution: {integrity: sha512-LNeF7iSVbxX7Cq3fJmi4QnwsEEnd1oEfzqCiBeNzPLHNN9jZa9jZE0OQev3kujC/cjyuL6nZq/QToSPIPk7kXg==}
+    engines: {node: '>= 20.19.*'}
     hasBin: true
     peerDependencies:
       rollup: ^4.6.0
@@ -5300,8 +5300,8 @@ packages:
     resolution: {integrity: sha512-89oVHVJwmLDvGvAUWgS87KpBoRhy3aZ6U0Ql6HOmU4TrPkyaa8pM0W81wj9cIwjYprcQtN9EwzZMHnq46+oUyw==}
     engines: {node: 8.* || 10.* || >= 12}
 
-  ember-source@7.4.1:
-    resolution: {integrity: sha512-fjRkrRPT9RsPv9pCevSJfRfJsBlJpTapT+p74ShtoPwEgoJG5OclT8/RXP/iu0gVLMvsD7RuTy4RxltlMEP6Ug==}
+  ember-source@7.4.2:
+    resolution: {integrity: sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
@@ -9888,7 +9888,7 @@ snapshots:
       - '@glint/template'
       - supports-color
 
-  '@embroider/addon-dev@8.5.3(@glint/template@1.11.2)(rollup@4.69.0)(supports-color@10.2.2)':
+  '@embroider/addon-dev@8.6.0(@glint/template@1.11.2)(rollup@4.69.0)(supports-color@10.2.2)':
     dependencies:
       '@embroider/core': 4.6.10(@glint/template@1.11.2)(supports-color@10.2.2)
       '@rollup/pluginutils': 5.1.4(rollup@4.69.0)
@@ -10206,7 +10206,7 @@ snapshots:
     dependencies:
       '@glimmer/interfaces': 0.94.6
 
-  '@glint/ember-tsc@1.14.5(ember-source@7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
+  '@glint/ember-tsc@1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@glimmer/syntax': 0.95.0
       '@glint/template': 1.11.2
@@ -10227,7 +10227,7 @@ snapshots:
       vscode-languageserver-textdocument: 1.0.12
       vscode-uri: 3.1.0
     optionalDependencies:
-      ember-source: 7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2)
+      ember-source: 7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
@@ -12809,7 +12809,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-source@7.4.1(@glimmer/component@2.0.0)(supports-color@10.2.2):
+  ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2):
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       '@embroider/addon-shim': 1.11.0
