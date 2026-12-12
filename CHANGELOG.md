@@ -1,5 +1,10 @@
 # Changelog
 
+
+
+
+
+
 ## Release (2026-12-05)
 
 * @gossi/config-eslint 1.5.0 (minor)
