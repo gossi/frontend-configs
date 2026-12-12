@@ -1,37 +1,13 @@
 {
   "solution": {
     "@gossi/config-eslint": {
-      "impact": "minor",
-      "oldVersion": "1.4.0",
-      "newVersion": "1.5.0",
-      "tagName": "latest",
-      "constraints": [
-        {
-          "impact": "minor",
-          "reason": "Appears in changelog section :rocket: Enhancement"
-        },
-        {
-          "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
-        }
-      ],
-      "pkgJSONPath": "./packages/eslint/package.json"
+      "oldVersion": "1.5.0"
     },
     "@gossi/config-oxfmt": {
       "oldVersion": "0.0.1"
     },
     "@gossi/config-oxlint": {
-      "impact": "minor",
-      "oldVersion": "0.0.1",
-      "newVersion": "0.1.0",
-      "tagName": "latest",
-      "constraints": [
-        {
-          "impact": "minor",
-          "reason": "Appears in changelog section :rocket: Enhancement"
-        }
-      ],
-      "pkgJSONPath": "./packages/oxlint/package.json"
+      "oldVersion": "0.1.0"
     },
     "@gossi/config-postcss": {
       "oldVersion": "1.1.5"
@@ -49,5 +25,5 @@
       "oldVersion": "1.2.4"
     }
   },
-  "description": "## Release (2026-12-05)\n\n* @gossi/config-eslint 1.5.0 (minor)\n* @gossi/config-oxlint 0.1.0 (minor)\n\n#### :rocket: Enhancement\n* `@gossi/config-eslint`, `@gossi/config-oxlint`\n  * [#1759](https://github.com/gossi/frontend-configs/pull/1759) eslint -> oxc migration ([@gossi](https://github.com/gossi))\n\n#### :bug: Bug Fix\n* `@gossi/config-eslint`\n  * [#1737](https://github.com/gossi/frontend-configs/pull/1737) Fix detection-based rules ([@gossi](https://github.com/gossi))\n\n#### Committers: 1\n- Thomas Gossmann ([@gossi](https://github.com/gossi))\n"
+  "description": "\n\n\n\n"
 }
