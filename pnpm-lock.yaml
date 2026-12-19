@@ -263,8 +263,8 @@ catalogs:
       specifier: ^2.0.0
       version: 2.0.0
     '@glint/ember-tsc':
-      specifier: 1.14.5
-      version: 1.14.5
+      specifier: 1.14.6
+      version: 1.14.6
     '@glint/template':
       specifier: ^1.7.3
       version: 1.11.2
@@ -672,7 +672,7 @@ importers:
         version: 2.0.0
       '@glint/ember-tsc':
         specifier: catalog:ember
-        version: 1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.6(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: catalog:ember
         version: 1.11.2
@@ -801,7 +801,7 @@ importers:
         version: 2.0.0
       '@glint/ember-tsc':
         specifier: catalog:ember
-        version: 1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.6(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: catalog:ember
         version: 1.11.2
@@ -966,7 +966,7 @@ importers:
         version: 2.0.0
       '@glint/ember-tsc':
         specifier: catalog:ember
-        version: 1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 1.14.6(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@glint/template':
         specifier: catalog:ember
         version: 1.11.2
@@ -2312,8 +2312,8 @@ packages:
   '@glimmer/wire-format@0.94.8':
     resolution: {integrity: sha512-A+Cp5m6vZMAEu0Kg/YwU2dJZXyYxVJs2zI57d3CP6NctmX7FsT8WjViiRUmt5abVmMmRH5b8BUovqY6GSMAdrw==}
 
-  '@glint/ember-tsc@1.14.5':
-    resolution: {integrity: sha512-e4MAHnN+sYVSFxqEuYhYgoXnqy3d/iTrED1zucVL5CnM1tVhtyjkLuLqbCIumBKyUq6at2yWIh4RjVpE8efMYQ==}
+  '@glint/ember-tsc@1.14.6':
+    resolution: {integrity: sha512-q6S+1nf00YIRdDVyIi83Q7ZP70CVPLkoXryOfGnyVPdJlF5nh7GoskeWmQ6trEoh1W08bhaNk6QgdbGphy7nWQ==}
     hasBin: true
     peerDependencies:
       ember-source: '>=3.28.0'
@@ -10128,7 +10128,7 @@ snapshots:
     dependencies:
       '@glimmer/interfaces': 0.94.6
 
-  '@glint/ember-tsc@1.14.5(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
+  '@glint/ember-tsc@1.14.6(ember-source@7.4.2(@glimmer/component@2.0.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@glimmer/syntax': 0.95.0
       '@glint/template': 1.11.2
