@@ -73,20 +73,21 @@ export default defineConfig({
 The `node` config is a factory called with the project root (`import.meta.dirname`) because
 certain rules can only apply when the project being linted actually supports them:
 
-| Condition (`<root>/…`)           | Effect                                                                |
-| -------------------------------- | --------------------------------------------------------------------- |
-| no `tsconfig.json`               | `typescript` plugin disabled — **zero** `typescript/*` rules resolve  |
-| `tsconfig.json` present          | `typescript` plugin + ported TS rulesets on `**/*.ts` (not `*.d.ts`)  |
-| …and `oxlint-tsgolint` installed | `options.typeAware: true` — the type-aware rules run                  |
-| …but `oxlint-tsgolint` missing   | type-aware rules stay dormant — instead of failing the whole lint run |
+| Condition (`<root>/…`)                     | Effect                                                                  |
+| ------------------------------------------ | ----------------------------------------------------------------------- |
+| no `tsconfig.json`                         | `typescript` plugin disabled, **zero** `typescript/*` rules resolve     |
+| `tsconfig.json` present                    | `typescript` plugin + ported TS rulesets on `**/*.ts` (not `*.d.ts`)    |
+| …and a backend (`oxlint-tsgolint` or `tsrs`) | `options.typeAware: true`, the type-aware rules run                     |
+| …but no backend installed                  | type-aware rules stay dormant instead of failing the whole lint run     |
 
-JS-only projects never see a TypeScript rule — not even the syntax-level defaults. Installation
-presence is probed with Node's official module resolution
-(`createRequire(root/package.json).resolve('oxlint-tsgolint/package.json')`), so hoisted
-layouts are followed. Under pnpm's virtual store the probe is evaluated in `oxlint`'s
-module context and can see a `oxlint-tsgolint` provided by a sibling workspace package;
-in that corner case type-aware rules are enabled while the `oxlint` runtime may still not
-locate the executable — install `oxlint-tsgolint` per project that lints TypeScript.
+JS-only projects never see a TypeScript rule, not even the syntax-level defaults. Type-aware
+linting runs through one of two interchangeable backends: `oxlint-tsgolint` or `tsrs` (the Rust
+port of TypeScript, whose `tsrs-lint` Oxlint 1.92.0 and later auto-discovers). Installation
+presence is probed with Node's official module resolution.
+Under pnpm's virtual store the probe is evaluated in `oxlint`'s module context and can
+see a backend provided by a sibling workspace package; in that corner case type-aware rules are
+enabled while the `oxlint` runtime may still not locate the executable, so install the backend per
+project that lints TypeScript.
 
 > [!TIP]
 > The presets ship `.d.ts` files (`OxlintConfig` / `OxfmtConfig`), so editors and `tsc` get
@@ -109,12 +110,14 @@ locate the executable — install `oxlint-tsgolint` per project that lints TypeS
 > 1.92). Keep `ignorePatterns` in your root config.
 
 > [!NOTE]
-> Type-aware linting requires the `oxlint-tsgolint` package to be installed in the
-> consuming project — the preset probes it and keeps type-aware rules dormant when it is
-> missing:
+> Type-aware linting needs a backend package installed in the consuming project, either
+> `oxlint-tsgolint` or `tsrs`. The preset probes for both and keeps type-aware rules dormant
+> when neither is present:
 >
 > ```sh
+> # either one is enough
 > pnpm add -D oxlint-tsgolint
+> pnpm add -D tsrs
 > ```
 
 ## Known gaps (no oxlint equivalent, rules dropped)

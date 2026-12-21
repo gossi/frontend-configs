@@ -1,7 +1,6 @@
 /**
- * Port of the type-aware `typescript-eslint` rulesets, configured to the values of
- * `@gossi/config-eslint`. These require `options.typeAware` and the `oxlint-tsgolint` package.
- * Rules without an oxlint equivalent are omitted; see the README for the full list.
+ * Port of the type-aware rulesets. These require `options.typeAware` and
+ * a backend, `oxlint-tsgolint` or `tsrs`.
  */
 export default {
   'no-array-constructor': 'error',

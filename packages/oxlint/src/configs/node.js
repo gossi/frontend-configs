@@ -1,6 +1,6 @@
 import { defineConfig } from 'oxlint';
 
-import { hasTsgolint, hasTypescript } from '../utils.js';
+import { hasTypeAwareBackend, hasTypescript } from '../utils.js';
 import base from './base.js';
 import tsTyped from './rules/typescript-typed.js';
 import ts from './rules/typescript.js';
@@ -20,9 +20,9 @@ import ts from './rules/typescript.js';
  *   TypeScript rules, not even the syntax-level ones.
  * - `tsconfig.json` present: the ported TypeScript rulesets apply to TypeScript files,
  *   excluding declaration files — the typescript-eslint configs ignore `d.ts` by default.
- * - type-aware rules additionally require `oxlint-tsgolint`; if it is not installed,
- *   `options.typeAware` stays `false` and those rules stay dormant instead of failing
- *   the whole lint run.
+ * - type-aware rules additionally need a backend, `oxlint-tsgolint` or `tsrs`; if neither
+ *   is installed, `options.typeAware` stays `false` and those rules stay dormant instead of
+ *   failing the whole lint run.
  *
  * @param {string} root the directory of the Oxlint config file. can be import.meta.dirname
  */
@@ -50,11 +50,12 @@ export default function config(root) {
     },
 
     /**
-     * Enables the type-aware rules, the port of the `typescript-typed` ruleset.
+     * Enables the type-aware rules, the port of the `typescript-typed` ruleset. Needs a
+     * backend (`oxlint-tsgolint` or `tsrs`) alongside `tsconfig.json`.
      */
     options: {
       ...base.options,
-      typeAware: hasTS && hasTsgolint(root)
+      typeAware: hasTS && hasTypeAwareBackend(root)
     },
 
     rules: {
