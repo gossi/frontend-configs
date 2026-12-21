@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-21)
+
+* @gossi/config-oxlint 0.2.0 (minor)
+
+#### :rocket: Enhancement
+* `@gossi/config-oxlint`
+  * [#1785](https://github.com/gossi/frontend-configs/pull/1785) Type aware linting rules now detect for `oxlint-tsgolint` or `tsrs` ([@gossi](https://github.com/gossi))
+
+#### Committers: 1
+- Thomas Gossmann ([@gossi](https://github.com/gossi))
+
 ## Release (2026-12-05)
 
 * @gossi/config-eslint 1.5.0 (minor)
