@@ -22,7 +22,7 @@
     "eslint": "catalog:lint",
     "oxfmt": "catalog:lint",
     "oxlint": "catalog:lint",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxlint-tsgolint": "7.1.2000",
     "prettier": "catalog:lint",
     "tsdown": "catalog:build",
     "typescript": "catalog:build",
