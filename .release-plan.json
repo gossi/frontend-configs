@@ -7,17 +7,7 @@
       "oldVersion": "0.0.1"
     },
     "@gossi/config-oxlint": {
-      "impact": "minor",
-      "oldVersion": "0.1.0",
-      "newVersion": "0.2.0",
-      "tagName": "latest",
-      "constraints": [
-        {
-          "impact": "minor",
-          "reason": "Appears in changelog section :rocket: Enhancement"
-        }
-      ],
-      "pkgJSONPath": "./packages/oxlint/package.json"
+      "oldVersion": "0.2.0"
     },
     "@gossi/config-postcss": {
       "oldVersion": "1.1.5"
@@ -35,5 +25,5 @@
       "oldVersion": "1.2.4"
     }
   },
-  "description": "## Release (2026-12-21)\n\n* @gossi/config-oxlint 0.2.0 (minor)\n\n#### :rocket: Enhancement\n* `@gossi/config-oxlint`\n  * [#1785](https://github.com/gossi/frontend-configs/pull/1785) Type aware linting rules now detect for `oxlint-tsgolint` or `tsrs` ([@gossi](https://github.com/gossi))\n\n#### Committers: 1\n- Thomas Gossmann ([@gossi](https://github.com/gossi))\n"
+  "description": "\n\n\n\n"
 }
