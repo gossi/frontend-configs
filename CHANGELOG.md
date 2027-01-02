@@ -1,5 +1,10 @@
 # Changelog
 
+
+
+
+
+
 ## Release (2026-12-21)
 
 * @gossi/config-oxlint 0.2.0 (minor)
