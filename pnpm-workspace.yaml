@@ -181,6 +181,6 @@ catalogs:
     testem: ^3.17.0
     vitest: ^5.0.0
   lib:
-    "ember-storybook": ^0.6.0
+    "ember-storybook": ^0.7.0
     "globals": "^17.0.0"
     storybook: ^11.0.0

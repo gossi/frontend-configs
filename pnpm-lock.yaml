@@ -291,8 +291,8 @@ catalogs:
       version: 4.1.0
   lib:
     ember-storybook:
-      specifier: ^0.6.0
-      version: 0.6.0
+      specifier: ^0.7.0
+      version: 0.7.0
     globals:
       specifier: ^17.0.0
       version: 17.6.0
@@ -711,7 +711,7 @@ importers:
         version: 7.5.0(@glimmer/component@2.0.0)(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
-        version: 0.6.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 0.7.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0))
       eslint:
         specifier: catalog:lint
         version: 10.5.0(supports-color@10.2.2)
@@ -855,7 +855,7 @@ importers:
         version: 7.5.0(@glimmer/component@2.0.0)(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
-        version: 0.6.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 0.7.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0))
       ember-welcome-page:
         specifier: ^8.0.6
         version: 8.0.6(@babel/core@7.29.7(supports-color@10.2.2))
@@ -1014,7 +1014,7 @@ importers:
         version: 7.5.0(@glimmer/component@2.0.0)(supports-color@10.2.2)
       ember-storybook:
         specifier: catalog:lib
-        version: 0.6.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0))
+        version: 0.7.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0))
       ember-welcome-page:
         specifier: ^8.0.6
         version: 8.0.6(@babel/core@7.29.7(supports-color@10.2.2))
@@ -5309,8 +5309,8 @@ packages:
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
 
-  ember-storybook@0.6.0:
-    resolution: {integrity: sha512-WuD6JTBJD2AD5O7ffv5QOK5WX/cFswrXeI7pAReffhTI7pxBB+6L+Hr3MLCmnNvFloaVxkFedJ0pwN5hBWLndQ==}
+  ember-storybook@0.7.0:
+    resolution: {integrity: sha512-D8Qnk4LOQkk38XZ3oTTr3GwiSQKY+YFOk2gqxxegx2wQWCE3mqJN3LTH2QP9HSrQeneg4Dc+SP3I7bvWwXfG1g==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       storybook: ^10.5.0
@@ -12663,7 +12663,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-storybook@0.6.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0)):
+  ember-storybook@0.7.0(@babel/core@7.29.7(supports-color@10.2.2))(@types/react@19.3.4)(react@19.2.0)(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(typescript@6.0.3)(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0)):
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.3.4)(react@19.2.0)
       '@storybook/builder-vite': 10.6.2(storybook@11.0.2(@types/react@19.3.4)(prettier@3.9.4)(react@19.2.0))(vite@8.0.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@types/node@26.6.12)(esbuild@0.27.1)(terser@5.51.2)(yaml@2.9.0))
